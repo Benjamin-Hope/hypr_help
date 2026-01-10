@@ -1,0 +1,8 @@
+{
+  "app_name": ["Hyprland Shortcuts", "Git Commands"],
+  "app_path": [
+    "scripts/help_filter.sh",
+    "/home/ravens-by-echo/Downloads/git.pdf"
+  ],
+  "app_type": ["executable", "note"]
+}

@@ -1,0 +1,64 @@
+{
+    "help_keys": {
+        "fullscreen": {
+            "description": "Toggle fullscreen mode.",
+            "tool": "Hyprland Conf file at ${HOME}/.config/hypr/hyprland.conf",
+            "keys": [
+                "SUPER+Ctrl+F"
+            ]
+        },
+        "screenshot": {
+            "description": "Take a screenshot of the current window.",
+            "tool": "hypershot configured in Hyprland Conf file at ${HOME}/.config/hypr/hyprland.conf",
+            "keys": [
+                "SUPER+Shift+P"
+            ]
+        },
+        "open_terminal": {
+            "description": "Open the default terminal emulator.",
+            "tool": "Terminal emulator configured in Hyprland Conf file at ${HOME}/.config/hypr/hyprland.conf",
+            "keys": [
+                "SUPER+Enter"
+            ]
+        },
+        "close_window": {
+            "description": "Close the currently focused window.",
+            "tool": "Hyprland Conf file at ${HOME}/.config/hypr/hyprland.conf",
+            "keys": [
+                "SUPER+Q"
+            ]
+        },
+        "switch_workspace": {
+            "description": "Switch to a different workspace. Depending on the screen additonal keys are used to switch workspaces on different monitors.",
+            "tool": "Hyprland Conf file at ${HOME}/.config/hypr/hyprland.conf",
+            "keys": [
+                "SUPER(and ALT)+1",
+                "SUPER(and ALT)+2",
+                "SUPER(and ALT)+3",
+                "SUPER(and ALT)+4",
+                "SUPER(and ALT)+5"
+            ]
+        },
+        "open_application_launcher": {
+            "description": "Open the application launcher.",
+            "tool": "Application launcher WOFI configured in Hyprland Conf file at ${HOME}/.config/wofi",
+            "keys": [
+                "SUPER+Space"
+            ]
+        },
+        "move_window": {
+            "description": "Move the currently focused window.",
+            "tool": "Hyprland Conf file at ${HOME}/.config/hypr/hyprland.conf",
+            "keys": [
+                "SUPER+Shift+Arrow Keys"
+            ]
+        },
+        "swap_window": {
+            "description": "Swap the currently focused window with another window in the specified direction.",
+            "tool": "Hyprland Conf file at ${HOME}/.config/hypr/hyprland.conf",
+            "keys": [
+                "SUPER+Ctrl+Arrow Keys"
+            ]
+        }
+    }
+}
